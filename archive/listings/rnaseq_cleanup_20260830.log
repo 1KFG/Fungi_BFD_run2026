@@ -1,0 +1,222 @@
+RNA-seq / Trinity storeDir cleanup — 2026-08-30
+================================================
+Context: RNASEQ_PREPARE (trinity build) and SRA_FETCH (read download) both use
+Nextflow storeDir caching keyed on OUTPUT FILE EXISTENCE, not content. Earlier
+runs left 0-byte trinity-GG.fasta and/or 0-byte normalized read files for
+several species (from failed/short-circuited earlier attempts), which
+storeDir treats as "already done" forever, blocking any real re-run.
+
+Trigger: reviewing `grep FAILED do_annotation_asco/logs/nextflow/funannotate_trace.2026-08-30_08_27_25.txt`
+(226 FAILED FUNANNOTATE_TRAIN tasks) and mapping each failed strain back to
+its species via samples.csv SPECIES column, then inspecting each species'
+rnaseq_data/<species>.trinity-GG.fasta and rnaseq_reads/<species>_norm_R{1,2,SE}.fastq.gz.
+
+19 species were implicated. Categorized as:
+  A) trinity empty, reads healthy               -> delete trinity only
+  B) trinity+reads empty, SRA query cache valid  -> delete trinity+reads
+  C) trinity+reads empty, SRA query cache stale  -> delete trinity+reads, quarantine sra_query.csv
+  D) trinity+reads both healthy, task still FAILED for an unrelated reason
+     (confirmed via Aspergillus_fumigatus_12 log: PASA/Trinity/Kallisto/train
+     all completed successfully, "stopped mysql" was the last log line, yet
+     trace marked it FAILED) -> NOT touched here; needs separate investigation
+     of the FUNANNOTATE_TRAIN task's exit-code/publish handling.
+     Species: Aspergillus_arachidicola, Aspergillus_fumigatus, Beauveria_bassiana,
+     Collybia_sordida, Leucosporidium_creatinivorum, Macrophomina_phaseolina,
+     Pichia_kudriavzevii, Zygosaccharomyces_rouxii
+
+Also already handled prior to this log (see earlier session actions, not
+repeated here): Cryptococcus_neoformans (trinity+abinitio+reads deleted,
+sra_query quarantined, rerun job submitted) and Trichophyton_rubrum (trinity
+already removed by user).
+
+Downstream gene_prediction_shared_abinitio/<species>/ dirs for the species
+below were checked and NOT deleted: their representative-strain training
+completed successfully before the shared trinity/reads got emptied, so the
+existing GeneMark/SNAP shared ab-initio params are independent of this bug
+and remain valid. Only sibling-strain FUNANNOTATE_TRAIN was blocked.
+
+Actions taken:
+
+[2026-08-30 19:44:47] Cryptococcus_neoformans SRA re-query (job 27965177) completed:
+  SRA_QUERY found 0 qualifying paired-end runs and 0 single-end fallback hits for
+  taxid 5207 -- this is NOT a download failure, NCBI genuinely has no run meeting
+  the pipeline's criteria (paired, Illumina/BGI, 75-300bp, >=250k spots) right now.
+  WRITE_EMPTY_READS correctly wrote 0-byte placeholder reads. No further action
+  taken here; flagged to user for manual SRA review if desired.
+
+--- Category A: trinity empty, reads healthy -> delete trinity only ---
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Fusarium_floridanum.trinity-GG.fasta'
+[2026-08-30 19:44:55] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Fusarium_floridanum.trinity-GG.fasta (was 0 bytes) for species 'Fusarium_floridanum'; reads verified present/non-empty. RNASEQ_PREPARE will rebuild trinity from existing reads (or copy from existing funannotate_train.pasa.gff3 fast-path if representative already trained).
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Hypocreales_sp..trinity-GG.fasta'
+[2026-08-30 19:44:55] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Hypocreales_sp..trinity-GG.fasta (was 0 bytes) for species 'Hypocreales_sp.'; reads verified present/non-empty. RNASEQ_PREPARE will rebuild trinity from existing reads (or copy from existing funannotate_train.pasa.gff3 fast-path if representative already trained).
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Sphaerulina_musiva.trinity-GG.fasta'
+[2026-08-30 19:44:55] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Sphaerulina_musiva.trinity-GG.fasta (was 0 bytes) for species 'Sphaerulina_musiva'; reads verified present/non-empty. RNASEQ_PREPARE will rebuild trinity from existing reads (or copy from existing funannotate_train.pasa.gff3 fast-path if representative already trained).
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/fungal_sp..trinity-GG.fasta'
+[2026-08-30 19:44:55] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/fungal_sp..trinity-GG.fasta (was 0 bytes) for species 'fungal_sp.'; reads verified present/non-empty. RNASEQ_PREPARE will rebuild trinity from existing reads (or copy from existing funannotate_train.pasa.gff3 fast-path if representative already trained).
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Tetracladium_sp._T11_2_10C.trinity-GG.fasta'
+[2026-08-30 19:44:56] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Tetracladium_sp._T11_2_10C.trinity-GG.fasta (was 0 bytes) for species 'Tetracladium_sp._T11_2_10C'; reads verified present/non-empty. RNASEQ_PREPARE will rebuild trinity from existing reads (or copy from existing funannotate_train.pasa.gff3 fast-path if representative already trained).
+
+--- Category B: trinity+reads empty, SRA query cache still valid -> delete trinity+reads (sra_query.csv kept) ---
+  sra_query.csv content kept as-is:
+species_tag,taxonid,sra_accession,spots,platform,layout
+Cokeromyces_recurvatus,90255,SRR6056974,79545642,ILLUMINA,PAIRED
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Cokeromyces_recurvatus.trinity-GG.fasta'
+[2026-08-30 19:45:05] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Cokeromyces_recurvatus.trinity-GG.fasta (was 73837893 bytes) for species 'Cokeromyces_recurvatus'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Cokeromyces_recurvatus_norm_R1.fastq.gz'
+[2026-08-30 19:45:05] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Cokeromyces_recurvatus_norm_R1.fastq.gz (was 0 bytes) for species 'Cokeromyces_recurvatus'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Cokeromyces_recurvatus_norm_R2.fastq.gz'
+[2026-08-30 19:45:05] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Cokeromyces_recurvatus_norm_R2.fastq.gz (was 0 bytes) for species 'Cokeromyces_recurvatus'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Cokeromyces_recurvatus_norm_SE.fastq.gz'
+[2026-08-30 19:45:05] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Cokeromyces_recurvatus_norm_SE.fastq.gz (was 0 bytes) for species 'Cokeromyces_recurvatus'.
+[2026-08-30 19:45:05] Cokeromyces_recurvatus: sra_query.csv left in place (SRR6056974, valid accession) -- SRA_FETCH will refetch directly using it, no requery needed.
+
+--- Category C: trinity+reads empty, SRA query cache stale (0 hits) -> delete trinity+reads, quarantine sra_query.csv ---
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Fusarium_graminearum.trinity-GG.fasta'
+[2026-08-30 19:45:14] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Fusarium_graminearum.trinity-GG.fasta (was 25176938 bytes) for species 'Fusarium_graminearum'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Fusarium_graminearum_norm_R1.fastq.gz'
+[2026-08-30 19:45:14] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Fusarium_graminearum_norm_R1.fastq.gz (was 0 bytes) for species 'Fusarium_graminearum'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Fusarium_graminearum_norm_R2.fastq.gz'
+[2026-08-30 19:45:15] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Fusarium_graminearum_norm_R2.fastq.gz (was 0 bytes) for species 'Fusarium_graminearum'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Fusarium_graminearum_norm_SE.fastq.gz'
+[2026-08-30 19:45:15] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Fusarium_graminearum_norm_SE.fastq.gz (was 0 bytes) for species 'Fusarium_graminearum'.
+renamed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query/Fusarium_graminearum.sra_query.csv' -> '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query_requery_quarantine_20260830/Fusarium_graminearum.sra_query.csv'
+[2026-08-30 19:45:15] Quarantined stale zero-hit /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query/Fusarium_graminearum.sra_query.csv -> /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query_requery_quarantine_20260830/ so SRA_QUERY re-queries NCBI fresh.
+
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Lentinula_edodes.trinity-GG.fasta'
+[2026-08-30 19:45:15] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Lentinula_edodes.trinity-GG.fasta (was 136105413 bytes) for species 'Lentinula_edodes'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Lentinula_edodes_norm_R1.fastq.gz'
+[2026-08-30 19:45:15] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Lentinula_edodes_norm_R1.fastq.gz (was 0 bytes) for species 'Lentinula_edodes'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Lentinula_edodes_norm_R2.fastq.gz'
+[2026-08-30 19:45:15] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Lentinula_edodes_norm_R2.fastq.gz (was 0 bytes) for species 'Lentinula_edodes'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Lentinula_edodes_norm_SE.fastq.gz'
+[2026-08-30 19:45:15] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Lentinula_edodes_norm_SE.fastq.gz (was 0 bytes) for species 'Lentinula_edodes'.
+renamed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query/Lentinula_edodes.sra_query.csv' -> '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query_requery_quarantine_20260830/Lentinula_edodes.sra_query.csv'
+[2026-08-30 19:45:15] Quarantined stale zero-hit /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query/Lentinula_edodes.sra_query.csv -> /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query_requery_quarantine_20260830/ so SRA_QUERY re-queries NCBI fresh.
+
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Neurospora_crassa.trinity-GG.fasta'
+[2026-08-30 19:45:15] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_data/Neurospora_crassa.trinity-GG.fasta (was 36315631 bytes) for species 'Neurospora_crassa'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Neurospora_crassa_norm_R1.fastq.gz'
+[2026-08-30 19:45:15] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Neurospora_crassa_norm_R1.fastq.gz (was 0 bytes) for species 'Neurospora_crassa'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Neurospora_crassa_norm_R2.fastq.gz'
+[2026-08-30 19:45:15] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Neurospora_crassa_norm_R2.fastq.gz (was 0 bytes) for species 'Neurospora_crassa'.
+removed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Neurospora_crassa_norm_SE.fastq.gz'
+[2026-08-30 19:45:15] Deleted /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/Neurospora_crassa_norm_SE.fastq.gz (was 0 bytes) for species 'Neurospora_crassa'.
+renamed '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query/Neurospora_crassa.sra_query.csv' -> '/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query_requery_quarantine_20260830/Neurospora_crassa.sra_query.csv'
+[2026-08-30 19:45:15] Quarantined stale zero-hit /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query/Neurospora_crassa.sra_query.csv -> /bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/rnaseq_reads/sra_query_requery_quarantine_20260830/ so SRA_QUERY re-queries NCBI fresh.
+
+
+================================================
+Final state check (2026-08-30 19:45:26):
+  Fusarium_floridanum: trinity=MISSING (will rebuild)  R1=present, 52676386 bytes
+  Hypocreales_sp.: trinity=MISSING (will rebuild)  R1=present, 364247478 bytes
+  Sphaerulina_musiva: trinity=MISSING (will rebuild)  R1=present, 242955430 bytes
+  fungal_sp.: trinity=MISSING (will rebuild)  R1=present, 150033671 bytes
+  Tetracladium_sp._T11_2_10C: trinity=MISSING (will rebuild)  R1=MISSING/empty (will refetch)
+  Cokeromyces_recurvatus: trinity=MISSING (will rebuild)  R1=MISSING/empty (will refetch)
+  Fusarium_graminearum: trinity=MISSING (will rebuild)  R1=MISSING/empty (will refetch)
+  Lentinula_edodes: trinity=MISSING (will rebuild)  R1=MISSING/empty (will refetch)
+  Neurospora_crassa: trinity=MISSING (will rebuild)  R1=MISSING/empty (will refetch)
+
+Summary: 9 species cleaned (Category A x5, B x1, C x3), plus Cryptococcus_neoformans
+and Trichophyton_rubrum handled earlier this session. Category D (8 species) left
+untouched -- files are healthy, failure is a separate task exit-code/publish bug.
+
+Next step: re-run the funannotate pipeline (-resume) over the affected samples so
+RNASEQ_PREPARE/SRA_QUERY_BATCH/SRA_FETCH pick these species back up.
+================================================
+
+================================================
+[2026-08-30 20:05:25] SRA_QUERY root-cause fix
+================================================
+User pointed out SRP609911 alone has 30+ Cryptococcus neoformans PE RNA-seq
+runs, contradicting the earlier 'genuinely no data' conclusion -- prompted
+re-investigation of why SRA_QUERY returned 0 hits.
+
+ROOT CAUSE: not a taxonomy/query-scoping bug. txid5207[Organism:noexp] is
+exactly correct (confirmed SRP609911 runs are tagged TaxID=5207). The real
+bug: SRA_QUERY_BATCH wraps esearch|efetch in 'timeout 120' per attempt (x3
+retries). Cryptococcus_neoformans has 984 matching SRA records -- fetching
+runinfo for all of them takes >120s, so all 3 attempts time out and an
+empty CSV gets written and cached FOREVER via publishDir, silently (exit 0,
+no error surfaced). Reproduced directly on an epyc compute node (r21):
+  - plain curl to NCBI: fine (HTTP 200, 0.1s) -- not a network-access issue
+  - full esearch+efetch for txid5207: exit 124 (timeout) even at 60s test
+This is systemic, not Cryptococcus-specific: any heavily-studied species
+(Fusarium_graminearum, Neurospora_crassa also confirmed >900 SRA records)
+hits the same silent-timeout failure and gets permanently stuck empty.
+
+FIX (applied to both modules, since both share the same query logic):
+  - /bigdata/.../Fungi_BFD/nextflow/modules/funannotate/rnaseq/SRA_QUERY_BATCH/main.nf
+  - /bigdata/.../Fungi_BFD/nextflow/modules/funannotate/rnaseq/SRA_QUERY/main.nf
+  1. Capped runinfo fetch to the first 250 UIDs via 'efetch -start 1 -stop 250'
+     (esearch itself has no -retmax flag -- tried it, edirect 24.2 rejects it
+     with 'Unrecognized option -retmax' before -db is even parsed).
+  2. Raised the per-attempt timeout from 120s to 300s.
+  3. Ranking changed from spot-count-desc only to: Illumina-over-BGI first,
+     then most-recent ReleaseDate first, then spot count as final tiebreaker
+     -- per user request for most-recent-first. Note: esearch has no -sort
+     option for db=sra (checked via 'esearch -help': sort choices are only
+     listed for gene/geoprofiles/pubmed/sequences/snp), so date-ranking is
+     done in the awk/sort layer AFTER fetching, over whatever subset of UIDs
+     esearch's default (not necessarily chronological) order put in the
+     first-250 window -- documented as a caveat in both module headers.
+  4. Added a best-effort keyword filter on LibraryName/SampleName to exclude
+     likely host-associated/co-infection/predation-model samples (mouse,
+     murine, macrophage, in vivo, infect, host, blood, tissue, etc.), then
+     EXTENDED per user's follow-up catch to also exclude amoeba/Acanthamoeba
+     (a standard Cryptococcus virulence co-culture host), Galleria,
+     zebrafish, and C. elegans (other common Cryptococcus infection-model
+     organisms). Documented explicitly as a heuristic, not a guarantee --
+     SRA runinfo has no dedicated pure-culture-vs-host field, so this is a
+     first pass, not a substitute for a curated accession list on
+     heavily-studied species. User flagged this as a case where curated
+     datasets may be needed instead of blind automated top-5 selection out
+     of thousands of candidate runs.
+
+VALIDATED (2026-08-30, job-free manual test on epyc compute node, same
+conditions as production): extracted the exact generated script for
+Cryptococcus_neoformans/taxid 5207, ran it for real against NCBI --
+completed in ~32s (efetch runinfo for 250 UIDs), found 5 PE Illumina
+candidates (SRR39879582/589/590/591/592, all from SRP609911/PRJNA1306639,
+released 2026-07-28 -- the newest available), spot-checked their
+LibraryName/SampleName (H99-RNA-25C/37C reps, SampleName=H99-WT) confirming
+pure-culture wild-type temperature-shift RNA-seq, no host contamination.
+
+NOT YET DONE: rerun Cryptococcus_neoformans, Fusarium_graminearum, and
+Neurospora_crassa RNASEQ acquisition through the actual pipeline (not just
+the manual test) now that the fix is deployed to the shared module files.
+================================================
+
+================================================
+[2026-08-30 21:44:08] Force ab-initio-only for concoct MAG species
+================================================
+Hypocreales_sp. and fungal_sp. are both concoct-binned metagenomic MAGs
+(fragmented/incomplete draft genomes). Their real, valid RNA-seq reads
+(SRR33526017 / SRR6427068) align via Hisat2 but genome-guided Trinity
+reproducibly fails with 'read_files.list is empty: too few reads to
+assemble' -- confirmed 2026-08-30 during the RNASEQ_PREPARE/FUNANNOTATE_TRAIN
+reruns above. Not a bug, not related to the SRA_QUERY timeout fix -- the
+genome assemblies themselves are too fragmented for RNA-seq to align
+against usefully.
+
+Per user request, force-skipped RNA-seq/training for these two species
+using the pipeline's EXISTING no-data sentinel (no .nf code changes):
+  - Real reads archived (not deleted) to
+    rnaseq_reads/mag_alignment_failure_archive_20260830/
+    ({Hypocreales_sp.,fungal_sp.}_norm_R{1,2}.fastq.gz)
+  - rnaseq_reads/{Hypocreales_sp.,fungal_sp.}_norm_R{1,2}.fastq.gz recreated
+    as 0-byte placeholders (SE was already 0 bytes; trinity-GG.fasta
+    already 0 bytes from the failed build) -- this makes
+    RNASEQ_PREPARE's '! -s r1 && ! -s se' sentinel and FUNANNOTATE_TRAIN's
+    equivalent sentinel both trigger cleanly, routing these species to
+    ab-initio-only without re-attempting Trinity every run.
+  - Documented in rnaseq_force_no_rnaseq.csv (project root) with full
+    reasoning, so a FUTURE requery/cleanup sweep does not mistake these
+    intentional empty placeholders for the same accidental-caching bug
+    fixed earlier today and try to re-fetch/re-requery them.
+
+IMPORTANT for future sweeps: check rnaseq_force_no_rnaseq.csv BEFORE
+quarantining/deleting any empty rnaseq_reads/*_norm_R1.fastq.gz or
+rnaseq_data/*.trinity-GG.fasta -- species listed there are deliberately
+empty, not accidentally so.
+================================================

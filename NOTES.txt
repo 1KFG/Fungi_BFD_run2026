@@ -1,0 +1,1 @@
+- added strain PYCC10392 to GCA_965643365.1_PYCC10392 as it did not come down automatically in the biosample/genome processing, based on NCBI Taxonomy validation this should be ncbi taxonid 1461763 Zygosaccharomyces sapae

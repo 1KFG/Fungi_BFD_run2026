@@ -40,3 +40,6 @@ slurm-*.out
 /backup*/
 /*_archive_*/
 /*_quarantine_*/
+
+# --- archive: large retired data stays on disk, not in git; archive/listings is tracked ---
+/archive/data/

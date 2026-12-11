@@ -1,0 +1,4 @@
+./Coleodictyospora_muriformis_UPVMICC_25-AK302.gff3.gz
+./Paracoccidioides_brasiliensis_Pb18.gff3.gz
+./Paracoccidioides_lutzii_Pb01.gff3.gz
+./Tremella_yokohamensis_NBRC_100148.gff3.gz

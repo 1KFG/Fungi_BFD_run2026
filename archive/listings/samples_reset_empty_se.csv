@@ -1,0 +1,124 @@
+ASMID,SPECIES_IN,STRAIN,BIOPROJECT,NCBI_TAXONID,BUSCO_LINEAGE,PHYLUM,SUBPHYLUM,CLASS,SUBCLASS,ORDER,FAMILY,GENUS,SPECIES,TRANSL_TABLE,LOCUSTAG
+GCA_040955805.1_AKA_AC3,Akanthomyces muscarius,AC3,PRJNA1059628,2231603,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Cordycipitaceae,Akanthomyces,Akanthomyces muscarius,1,FF0B17B2
+GCA_051527555.1_YNP2,Akanthomyces muscarius,DSM 3411,PRJNA1074702,2231603,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Cordycipitaceae,Akanthomyces,Akanthomyces muscarius,1,F5E3707A
+GCA_051529015.1_YNP65,Akanthomyces muscarius,MUC9713,PRJNA1074702,2231603,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Cordycipitaceae,Akanthomyces,Akanthomyces muscarius,1,F2C832B2
+GCF_028009165.1_ASM2800916v1,Akanthomyces muscarius,Ve6,PRJNA777543,2231603,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Cordycipitaceae,Akanthomyces,Akanthomyces muscarius,1,FEE3DA2F
+GCA_977862185.1_Abra43_GG,Alternaria brassicicola,,PRJEB104865,29001,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,Pleosporaceae,Alternaria,Alternaria brassicicola,1,FE544E6C
+GCA_002796735.1_ASM279673v1,Alternaria brassicicola,Abra43,PRJNA418710,29001,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,Pleosporaceae,Alternaria,Alternaria brassicicola,1,F97FA254
+GCA_023079265.1_ASM2307926v1,Alternaria brassicicola,Altbr1,PRJNA777748,29001,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,Pleosporaceae,Alternaria,Alternaria brassicicola,1,F8B1F6B8
+GCA_027569035.1_ASM2756903v1,Alternaria brassicicola,ATCC 96836,PRJNA852164,29001,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,Pleosporaceae,Alternaria,Alternaria brassicicola,1,FC0217B0
+GCA_059186605.1_Altbr_DSM62008,Alternaria brassicicola,DSM 62008,PRJNA1251268,29001,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,Pleosporaceae,Alternaria,Alternaria brassicicola,1,FBE1F7A0
+GCA_027569655.1_ASM2756965v1,Alternaria brassicicola,W 1,PRJNA852164,29001,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,Pleosporaceae,Alternaria,Alternaria brassicicola,1,F4C1D0EC
+GCA_040366785.1_JCM_6018_assembly_v001,Apiospora sphaerosperma,JCM 6018,PRJDB3556;PRJDB3638,2938339,dikarya,Ascomycota,,Sordariomycetes,,Amphisphaeriales,Apiosporaceae,Apiospora,Apiospora sphaerosperma,1,F9A897E8
+GCA_010015675.1_Bysci1,Byssothecium circinans,CBS 675.92,PRJNA239485,147558,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,Massarinaceae,Byssothecium,Byssothecium circinans,1,F451B373
+GCA_013620735.1_ASM1362073v1,Clavariopsis aquatica,WD A -00-1,PRJNA610219,253306,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,,Clavariopsis,Clavariopsis aquatica,1,FBF30D0E
+GCA_015039315.1_ClaPMI390,Clavulina sp. PMI_390,PMI_390,PRJNA243946,1486700,dikarya,Basidiomycota,,Agaricomycetes,,Cantharellales,Hydnaceae,Clavulina,Clavulina sp. PMI_390,1,F0CDC540
+GCF_030913505.1_Colph1,Colletotrichum phormii,CBS 102054,PRJNA333354,359342,dikarya,Ascomycota,,Sordariomycetes,,Glomerellales,Glomerellaceae,Colletotrichum,Colletotrichum phormii,1,F3278E82
+GCA_021432605.1_ConPMI546,Coniochaeta sp. PMI_546,PMI_546,PRJNA234867,1450552,dikarya,Ascomycota,,Sordariomycetes,,Coniochaetales,Coniochaetaceae,Coniochaeta,Coniochaeta sp. PMI_546,1,F7DEF038
+GCA_017654825.1_ASM1765482v1,Cryptococcus sp. T15_22C,T15_22C,PRJNA674641,2789580,dikarya,Basidiomycota,,Tremellomycetes,,Tremellales,Cryptococcaceae,Cryptococcus,Cryptococcus sp. T15_22C,1,F12C0E3F
+GCA_010093945.1_Delco1,Delitschia confertaspora ATCC 74209,ATCC 74209,PRJNA251766,1513339,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,Delitschiaceae,Delitschia,Delitschia confertaspora,1,FD4A104F
+GCA_964300245.1_162220,Diplodia sapinea,,PRJEB80906,66738,dikarya,Ascomycota,,Dothideomycetes,,Botryosphaeriales,Botryosphaeriaceae,Diplodia,Diplodia sapinea,1,F401F528
+GCA_056582465.1_Dsap_CMW190_1,Diplodia sapinea,CMW 190,PRJNA1240814,66738,dikarya,Ascomycota,,Dothideomycetes,,Botryosphaeriales,Botryosphaeriaceae,Diplodia,Diplodia sapinea,1,F0A64197
+GCA_056582485.1_Dsap_CMW45410_1,Diplodia sapinea,CMW 45410,PRJNA1240814,66738,dikarya,Ascomycota,,Dothideomycetes,,Botryosphaeriales,Botryosphaeriaceae,Diplodia,Diplodia sapinea,1,F661B95B
+GCA_000671355.1_Dpinea_v1.0,Diplodia sapinea CMW 190,CMW190,PRJNA215898,1400760,dikarya,Ascomycota,,Dothideomycetes,,Botryosphaeriales,Botryosphaeriaceae,Diplodia,Diplodia sapinea,1,FC7BD9F5
+GCA_000729945.1_ASM72994v1,Diplodia sapinea,CMW39103,PRJNA242796,66738,dikarya,Ascomycota,,Dothideomycetes,,Botryosphaeriales,Botryosphaeriaceae,Diplodia,Diplodia sapinea,1,F509D0FE
+GCA_023087385.1_ASM2308738v1,Diplodia sapinea,KE8364,PRJNA777748,66738,dikarya,Ascomycota,,Dothideomycetes,,Botryosphaeriales,Botryosphaeriaceae,Diplodia,Diplodia sapinea,1,F2362104
+GCA_023087305.1_ASM2308730v1,Diplodia sapinea,KE8391,PRJNA777748,66738,dikarya,Ascomycota,,Dothideomycetes,,Botryosphaeriales,Botryosphaeriaceae,Diplodia,Diplodia sapinea,1,F06ADF6D
+GCA_023085605.1_ASM2308560v1,Diplodia sapinea,KE8634,PRJNA777748,66738,dikarya,Ascomycota,,Dothideomycetes,,Botryosphaeriales,Botryosphaeriaceae,Diplodia,Diplodia sapinea,1,F9AE9137
+GCA_048593915.1_ASM4859391v1,Diplodia sapinea,ZXD319,PRJNA1222175,66738,dikarya,Ascomycota,,Dothideomycetes,,Botryosphaeriales,Botryosphaeriaceae,Diplodia,Diplodia sapinea,1,F98B3182
+GCA_046865985.1_ASM4686598v1,Epichloe canadensis,CWR34,PRJNA831097,1208345,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Clavicipitaceae,Epichloe,Epichloe canadensis,1,F624230E
+GCF_000313525.1_ASM31352v1,Fibroporia radiculosa,TFFH 294,PRJEA72357,599839,dikarya,Basidiomycota,,Agaricomycetes,,Polyporales,Fibroporiaceae,Fibroporia,Fibroporia radiculosa,1,FE93CCF8
+GCF_900044065.1_Genome_assembly_version_1,Fusarium mangiferae,MRC7560,PRJEB9887,192010,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium mangiferae,1,FFB55B7C
+GCA_013758935.1_ASM1375893v1,Fusarium mangiferae,NRRL 25226,PRJNA565749,192010,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium mangiferae,1,F1EEE230
+GCA_001680665.1_ASM168066v1,Fusarium virguliforme,Clinton-1B,PRJNA289542,232082,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium virguliforme,1,FA3807CD
+GCA_020883615.1_ASM2088361v1,Fusarium virguliforme,FV201,PRJNA773799,232082,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium virguliforme,1,F7212665
+GCA_020883605.1_ASM2088360v1,Fusarium virguliforme,Lake,PRJNA773799,232082,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium virguliforme,1,F3CE0215
+GCA_001680605.1_ASM168060v1,Fusarium virguliforme,LL0009,PRJNA289542,232082,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium virguliforme,1,F6A333D1
+GCA_020883595.1_ASM2088359v1,Fusarium virguliforme,LL36,PRJNA773799,232082,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium virguliforme,1,FDD3C725
+GCA_000585705.1_Fusarium_virguliforme_1.0,Fusarium virguliforme Mont-1,Mont-1,PRJNA63281,994087,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium virguliforme,1,F36EB6D7
+GCA_020883625.1_ASM2088362v1,Fusarium virguliforme,Mont1,PRJNA773799,232082,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium virguliforme,1,FD8B615C
+GCA_013363175.1_ASM1336317v1,Fusarium virguliforme,NRRL 31041,PRJNA511036,232082,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium virguliforme,1,F5AD6C21
+GCA_001680525.1_ASM168052v1,Fusarium virguliforme,NRRL 34551,PRJNA289542,232082,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Nectriaceae,Fusarium,Fusarium virguliforme,1,F8A3DA3A
+GCA_900108815.1_ASM90010881v1,Geosmithia morbida,,PRJEB13066,1094350,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Bionectriaceae,Geosmithia,Geosmithia morbida,1,FF8420CB
+GCF_012550715.1_ASM1255071v1,Geosmithia morbida,1262,PRJNA588799,1094350,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Bionectriaceae,Geosmithia,Geosmithia morbida,1,FA9365C4
+GCA_002120305.1_HypCO275_v1.0,Hypoxylon sp. CO27-5,CO27-5,PRJNA207870,1001938,dikarya,Ascomycota,,Sordariomycetes,,Xylariales,Hypoxylaceae,Hypoxylon,Hypoxylon sp. CO27-5,1,FB1354BD
+GCA_002120335.1_HypEC38_v3.0,Hypoxylon sp. EC38,EC38,PRJNA196031,1001937,dikarya,Ascomycota,,Sordariomycetes,,Xylariales,Hypoxylaceae,Hypoxylon,Hypoxylon sp. EC38,1,F5AA59F2
+GCA_000743315.1_LigRhi1.0,Lignosus rhinocerotis TM02,TM02,PRJNA212725,1379160,dikarya,Basidiomycota,,Agaricomycetes,,Polyporales,Polyporaceae,Lignosus,Lignosus rhinocerus,1,F6DB7A21
+GCA_048564935.1_ASM4856493v1,Lignosus tigris,CSTAN,PRJNA708337,1167601,dikarya,Basidiomycota,,Agaricomycetes,,Polyporales,Polyporaceae,Lignosus,Lignosus tigris,1,F525ADF9
+GCF_002104995.1_Linpe1,Linderina pennispora,ATCC 12442,PRJNA243942,61395,fungi,Kickxellomycota,,Kickxellomycetes,,Kickxellales,Kickxellaceae,Linderina,Linderina pennispora,1,F43C8248
+GCA_027575835.1_UCR_LipeNRRL3781_1.0,Linderina pennispora,NRRL 3781,PRJNA499694,61395,fungi,Kickxellomycota,,Kickxellomycetes,,Kickxellales,Kickxellaceae,Linderina,Linderina pennispora,1,FEA02C18
+GCA_977009815.1_PAMC26583G,Mrakia gelida,,PRJEB100863,105766,dikarya,Basidiomycota,,Tremellomycetes,,Cystofilobasidiales,Mrakiaceae,Mrakia,Mrakia gelida,1,F1B4EED6
+GCA_024345305.1_MgelidaMGH-2_01,Mrakia gelida,MGH-2,PRJDB13796,105766,dikarya,Basidiomycota,,Tremellomycetes,,Cystofilobasidiales,Mrakiaceae,Mrakia,Mrakia gelida,1,FB76C6E4
+GCA_017654745.1_ASM1765474v1,Mrakia gelida,T29_3_4C,PRJNA674641,105766,dikarya,Basidiomycota,,Tremellomycetes,,Cystofilobasidiales,Mrakiaceae,Mrakia,Mrakia gelida,1,F67A1567
+GCA_012980515.1_Ophcf2,Ophiocordyceps camponoti-floridani,EC05,PRJNA596481,2030778,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Ophiocordycipitaceae,Ophiocordyceps,Ophiocordyceps camponoti-floridani,1,FCC617B6
+GCA_019977855.1_ASM1997785v1,Penicillium aurantiogriseum,IBT 35659,PRJNA698798,36655,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium aurantiogriseum,1,F0C97111
+GCA_054124955.1_ASM5412495v1,Penicillium roqueforti,AOP18_B2_surf_bin_13,PRJEB64630,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F9C7733F
+GCA_054124415.1_ASM5412441v1,Penicillium roqueforti,AOP25_B1_coeur_bin_20,PRJEB64630,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FADBA3B2
+GCA_054124305.1_ASM5412430v1,Penicillium roqueforti,AOP25_B2_surf_bin_16,PRJEB64630,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FF4DADAB
+GCA_054123635.1_ASM5412363v1,Penicillium roqueforti,AOP37_A2_surf_bin_4,PRJEB64630,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F75CE3CA
+GCA_054123295.1_ASM5412329v1,Penicillium roqueforti,AOP43_C2_coeur_bin_16,PRJEB64630,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FA3784B7
+GCA_054123555.1_ASM5412355v1,Penicillium roqueforti,AOP4_A1_surf_bin_10,PRJEB64630,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F143E1A7
+GCA_054123515.1_ASM5412351v1,Penicillium roqueforti,AOP4_B2_surf_bin_7,PRJEB64630,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FA91BDA9
+GCA_023141385.1_ASM2314138v1,Penicillium roqueforti,CBS 147308,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FFDC4FD2
+GCA_023141315.1_ASM2314131v1,Penicillium roqueforti,CBS 147309,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FBEEC894
+GCA_023141305.1_ASM2314130v1,Penicillium roqueforti,CBS 147310,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F39D325D
+GCA_023141205.1_ASM2314120v1,Penicillium roqueforti,CBS 147311,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F2ED6305
+GCA_023138675.1_ASM2313867v1,Penicillium roqueforti,CBS 147317,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FD3A2761
+GCA_023065495.1_ASM2306549v1,Penicillium roqueforti,CBS 147318,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F81F22B1
+GCA_023138645.1_ASM2313864v1,Penicillium roqueforti,CBS 147325,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FD57EDE9
+GCA_023138615.1_ASM2313861v1,Penicillium roqueforti,CBS 147326,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F8DC521E
+GCA_023138445.1_ASM2313844v1,Penicillium roqueforti,CBS 147330,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F61C3FE2
+GCA_023138355.1_ASM2313835v1,Penicillium roqueforti,CBS 147331,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F9260E2F
+GCA_023065595.1_ASM2306559v1,Penicillium roqueforti,CBS 147332,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FFFE758C
+GCA_023138015.1_ASM2313801v1,Penicillium roqueforti,CBS 147333,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F1B8AD44
+GCA_022829115.1_ASM2282911v1,Penicillium roqueforti,CBS 147337,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F78B8097
+GCA_023138005.1_ASM2313800v1,Penicillium roqueforti,CBS 147338,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FDEB0A96
+GCA_023137995.1_ASM2313799v1,Penicillium roqueforti,CBS 147339,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F7DC9CE9
+GCA_023065465.1_ASM2306546v1,Penicillium roqueforti,CBS 147354,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FE793E60
+GCA_023065415.1_ASM2306541v1,Penicillium roqueforti,CBS 147355,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F74D9386
+GCA_023091085.1_ASM2309108v1,Penicillium roqueforti,CBS 147372,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F6F0E417
+GCA_001939915.1_ASM193991v1,Penicillium roqueforti,CECT 2905,PRJNA351232,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F44A80F2
+GCA_023141515.1_ASM2314151v1,Penicillium roqueforti,DTO 002-I6,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F3746AE2
+GCA_023141395.1_ASM2314139v1,Penicillium roqueforti,DTO 003-C3,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F8DA78BF
+GCA_023065655.1_ASM2306565v1,Penicillium roqueforti,DTO 006-G1,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F41190C0
+GCA_023141355.1_ASM2314135v1,Penicillium roqueforti,DTO 006-G7,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F5759D34
+GCA_023065685.1_ASM2306568v1,Penicillium roqueforti,DTO 012-A1,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FA87748E
+GCA_023141275.1_ASM2314127v1,Penicillium roqueforti,DTO 012-A7,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F5F7B868
+GCA_023065625.1_ASM2306562v1,Penicillium roqueforti,DTO 012-A8,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F7A3E9A9
+GCA_023141235.1_ASM2314123v1,Penicillium roqueforti,DTO 012-A9,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F7326C5F
+GCA_023141195.1_ASM2314119v1,Penicillium roqueforti,DTO 013-E5,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F7D3D1B3
+GCA_023065525.1_ASM2306552v1,Penicillium roqueforti,DTO 013-F2,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F59FBE94
+GCA_023141165.1_ASM2314116v1,Penicillium roqueforti,DTO 027-I6,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FB218947
+GCA_023141115.1_ASM2314111v1,Penicillium roqueforti,DTO 032-C6,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FEA4B3F5
+GCA_023141145.1_ASM2314114v1,Penicillium roqueforti,DTO 039-G3,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F935B2CF
+GCA_023141155.1_ASM2314115v1,Penicillium roqueforti,DTO 046-C5,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F3EB40CA
+GCA_000513255.1_PROQFM164_20130607,Penicillium roqueforti FM164,FM164,PRJEB4023,1365484,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F8142F07
+GCA_001599855.1_JCM_22842_assembly_v001,Penicillium roqueforti,JCM 22842,PRJDB3556;PRJDB3665,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F1158555
+GCA_023065375.1_ASM2306537v1,Penicillium roqueforti,LCP 96.3914a,PRJNA745079,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F4191283
+GCA_030518555.1_ASM3051855v1,Penicillium roqueforti,LCP06133,PRJNA933571,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FD72EEC7
+GCF_015533775.1_ASM1553377v1,Penicillium roqueforti,LCP96 04111,PRJNA627438,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F295EF12
+GCA_056153165.1_ASM5615316v1,Penicillium roqueforti,MJ0506,PRJNA1348334,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F780DDA4
+GCA_056153125.1_ASM5615312v1,Penicillium roqueforti,MJ1410,PRJNA1348334,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FE1014AA
+GCA_056153105.1_ASM5615310v1,Penicillium roqueforti,MJ1609,PRJNA1348334,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,FCAD2EA7
+GCA_056153085.1_ASM5615308v1,Penicillium roqueforti,MJ1703,PRJNA1348334,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F2E2B938
+GCA_000737485.2_PrP1-1.0,Penicillium roqueforti,UASWS P1,PRJNA239656,5082,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium roqueforti,1,F2C89821
+GCA_054124195.1_ASM5412419v1,Penicillium sp.,AOP25_D2_surf_bin_18,PRJEB64630,5081,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium sp.,1,F03B467B
+GCA_054123695.1_ASM5412369v1,Penicillium sp.,AOP33_2_surf_bin_18,PRJEB64630,5081,dikarya,Ascomycota,,Eurotiomycetes,,Eurotiales,Aspergillaceae,Penicillium,Penicillium sp.,1,FCE8A7C3
+GCA_025728135.1_ASM2572813v1,Phenoliferia glacialis,DBVPG 5880,PRJNA859109,418497,dikarya,Basidiomycota,,Microbotryomycetes,,Kriegeriales,Kriegeriaceae,Phenoliferia,Phenoliferia glacialis,1,FE31FC8F
+GCA_017654785.1_ASM1765478v1,Phenoliferia glacialis,T8_3_4C,PRJNA674641,418497,dikarya,Basidiomycota,,Microbotryomycetes,,Kriegeriales,Kriegeriaceae,Phenoliferia,Phenoliferia glacialis,1,F0B15B6C
+GCA_010093695.1_Photr1,Plenodomus tracheiphilus IPT5,IPT5,PRJNA223133,1408161,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,Leptosphaeriaceae,Plenodomus,Plenodomus tracheiphilus,1,F7301A11
+GCA_022560095.1_ASM2256009v1,Plenodomus tracheiphilus,MUCL 38481,PRJNA704491,1077377,dikarya,Ascomycota,,Dothideomycetes,,Pleosporales,Leptosphaeriaceae,Plenodomus,Plenodomus tracheiphilus,1,F34A7A51
+GCA_003316435.1_ASM331643v1,Russula virescens,MG14,PRJNA454572,71688,dikarya,Basidiomycota,,Agaricomycetes,,Russulales,Russulaceae,Russula,Russula virescens,1,F80A6CDA
+GCA_042920275.1_ASM4292027v1,Russula virescens,QTJ,PRJNA975268,71688,dikarya,Basidiomycota,,Agaricomycetes,,Russulales,Russulaceae,Russula,Russula virescens,1,FA2A0E12
+GCA_029379155.1_ST-P5,Sarocladium terricola,RCEF6201,PRJNA733847,1610694,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Sarocladiaceae,Sarocladium,Sarocladium terricola,1,F226B3A3
+GCA_017654775.1_ASM1765477v1,Tetracladium sp. T11_2_10C,T11_2_10C,PRJNA674641,2785798,dikarya,Ascomycota,,Leotiomycetes,,Helotiales,,Tetracladium,Tetracladium sp. T11_2_10C,1,F2944E44
+GCA_010583015.1_Totfu1,Tothia fuscella,CBS 130266,PRJNA245630,1048955,dikarya,Ascomycota,,Dothideomycetes,,Venturiales,Cylindrosympodiaceae,Tothia,Tothia fuscella,1,F7D69522
+GCF_028502605.1_ASM2850260v1,Trichoderma breve,T069,PRJNA883554,2034170,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Hypocreaceae,Trichoderma,Trichoderma breve,1,F6990FFC
+GCA_017654735.1_ASM1765473v1,Vishniacozyma victoriae,T18_1_22C,PRJNA674641,1895944,dikarya,Basidiomycota,,Tremellomycetes,,Tremellales,Bulleribasidiaceae,Vishniacozyma,Vishniacozyma victoriae,1,FD874E4D
+GCA_900519055.1_YAGA0,Yarrowia galli,CBS 9722,PRJEB18084,197054,dikarya,Ascomycota,,Dipodascomycetes,,Dipodascales,,Yarrowia,Yarrowia galli,1,F6B2B653
+GCA_058218465.1_ASM5821846v1,Yarrowia galli,E221,PRJNA1444087,197054,dikarya,Ascomycota,,Dipodascomycetes,,Dipodascales,,Yarrowia,Yarrowia galli,1,F07961DC
+GCA_007844265.1_ASM784426v1,Yarrowia galli,HXPF_0137,PRJNA541116,197054,dikarya,Ascomycota,,Dipodascomycetes,,Dipodascales,,Yarrowia,Yarrowia galli,1,F5993FC6
+GCA_900519005.1_YAPH0,Yarrowia phangngaensis,CBS 10407,PRJEB18088,444778,dikarya,Ascomycota,,Dipodascomycetes,,Dipodascales,,Yarrowia,Yarrowia phangngaensis,1,FA3B73A6
+GCA_030581735.1_ASM3058173v1,Yarrowia phangngaensis,NRRL Y- 63743,PRJNA736342,444778,dikarya,Ascomycota,,Dipodascomycetes,,Dipodascales,,Yarrowia,Yarrowia phangngaensis,1,F67DFFB9
+GCA_014925865.1_ASM1492586v1,Zelopaecilomyces penicillatus,CCMJ2836,PRJNA636207,264952,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Pseudodiploosporaceae,Zelopaecilomyces,Zelopaecilomyces penicillatus,1,F924ED11
+GCA_005765155.1_ASM576515v1,Zelopaecilomyces penicillatus,SAAS_ppe1,PRJNA541818,264952,dikarya,Ascomycota,,Sordariomycetes,,Hypocreales,Pseudodiploosporaceae,Zelopaecilomyces,Zelopaecilomyces penicillatus,1,FF876646
