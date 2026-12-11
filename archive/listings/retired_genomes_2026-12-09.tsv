@@ -1,0 +1,100 @@
+genome	species	phylum	group	reason	annotation_folder	folder_status	archive_path
+F0070829	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_CTeuk-1741	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_CTeuk-1741
+F0335E68	Saccharomyces cerevisiae	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F08DEF8A	Kluyveromyces lactis	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F0985C92	Boletus aff. violaceofuscus	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F09BBBDF	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_MCN1500_3B	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_MCN1500_3B
+F09F2697	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_XJ7.3	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_XJ7.3
+F0B78F3F	Phakopsora pachyrhizi	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F0C86779	Gigaspora margarita	Glomeromycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F114E9CC	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_HN1	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_HN1
+F195C07F	Paecilomyces variotii	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F20C03B1	Omphalotus olearius	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F2800DE7	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_WLP500	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_WLP500
+F2944E44	Tetracladium sp. T11_2_10C	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F2B139C7	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_AWRI1427	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_AWRI1427
+F2D6DAE5	Uromyces transversalis	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F2EDE5D5	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_Lalvin_L2056	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_Lalvin_L2056
+F2F0C078	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_AWRI795	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_AWRI795
+F30CE997	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_CTeuk-1822	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_CTeuk-1822
+F3626623	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_Y2805	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_Y2805
+F370419B	Saccharomyces cerevisiae	Ascomycota	E_no_assembly	in do_annotation/suppress.txt	Saccharomyces_cerevisiae_6P-33G-D373	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_6P-33G-D373
+F37796FF	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_db146	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_db146
+F3A5C26F	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_NBRC_2044	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_NBRC_2044
+F3C41C08	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_NCYC1414	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_NCYC1414
+F3DBBEFB	Nigrospora sphaerica	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F3E8F9AA	Entomophthora muscae	Entomophthoromycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F42D596D	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_IL-01	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_IL-01
+F44A3936	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_FDAARGOS_613	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_FDAARGOS_613
+F4836A96	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_AWRI1432	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_AWRI1432
+F4ABBCDF	Nakaseomyces glabratus	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F4D1A9C3	Blumeria graminis	Ascomycota	E_no_assembly	in do_annotation/suppress.txt	Blumeria_graminis_94202	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Blumeria_graminis_94202
+F503EFD9	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_yHQL694	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_yHQL694
+F53AA491	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_Y9	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_Y9
+F54DA2A6	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_YJM1463	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_YJM1463
+F59D580C	Aspergillus caesiellus	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F5B7DDE6	Phakopsora pachyrhizi	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F5C24C15	Herpotrichiellaceae sp.	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F627DE0C	Pichia awuae	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F63A685E	Uromyces transversalis	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F65172E6	Austropuccinia psidii	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F67871D3	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_F	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_F
+F67E7E1D	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_YJM555	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_YJM555
+F6869D93	Talaromyces atroroseus	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F69C1DF6	Phakopsora pachyrhizi	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F6E743E5	Blumeria graminis	Ascomycota	E_no_assembly	in do_annotation/suppress.txt	Blumeria_graminis_Bgt-70	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Blumeria_graminis_Bgt-70
+F70639FB	Batrachochytrium dendrobatidis	Chytridiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F714CA44	Nakaseomyces glabratus	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F728A095	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_AOP25_D2_surf_bin_9	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_AOP25_D2_surf_bin_9
+F75FC3C7	Cladosporium halotolerans	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F7650DC2	Boletus edulis	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F7EA7815	Xylaria striata	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F7F4E6D4	Lichtheimia ramosa	Mucoromycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F7F96FAB	Schizosaccharomyces sp. A1 LZ-2022	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F832490E	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_AWRI2911	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_AWRI2911
+F84ED380	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_AWRI935	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_AWRI935
+F852FC8F	Trichosporon inkin	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F8777DC3	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_SMY63	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_SMY63
+F8D3E6E9	Bulbothrix sp. DP-2024a	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F8EBF928	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_NBRC_1346	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_NBRC_1346
+F8F44FA9	Ophiocordyceps xuefengensis	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F8FB71BD	Saccharomyces kudriavzevii	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F8FDFE08	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_YJM320	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_YJM320
+F91F9F0F	Siphonaria sp. JEL0065	Chytridiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F940FAA0	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_AWRI767	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_AWRI767
+F96F1B1B	Austropuccinia psidii	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+F98CC132	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_YJM1419	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_YJM1419
+F99C5DA3	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_DJJ01	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_DJJ01
+FA95403C	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_AWRI1430	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_AWRI1430
+FB011B41	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_NBRC_110416	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_NBRC_110416
+FB527798	Hemileia vastatrix	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FB953FC1	Malasseziomycetes sp.	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FBA3B108	Saccharomyces cerevisiae	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FBD6922E	Austropuccinia psidii	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FBE1B2CA	Blumeria graminis	Ascomycota	E_no_assembly	in do_annotation/suppress.txt	Blumeria_graminis_JIW2	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Blumeria_graminis_JIW2
+FBE35F8D	Saccharomyces cerevisiae	Ascomycota	E_no_assembly	in do_annotation/suppress.txt	Saccharomyces_cerevisiae_CTeuk-1829	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_CTeuk-1829
+FBF9C705	Austropuccinia psidii	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FC15943B	Aspergillus versicolor	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FC82CD55	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_YJM271	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_YJM271
+FCAB5F5E	Chytridiomycetes sp.	Chytridiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FCBBE42F	Fusarium keratoplasticum	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FCEF8DFD	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_NBRC_2043	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_NBRC_2043
+FCFA6F9D	Yarrowia lipolytica	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FD280BF4	Saccharomyces cerevisiae	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FD53E2EA	Uromyces transversalis	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FD5F55C1	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_XP	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_XP
+FD6B2C3D	Diplocarpon coronariae	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FD6BC69C	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_CEN.PK113-7D	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_CEN.PK113-7D
+FDD8632A	Aspergillus japonicus	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FDD898D9	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_I-25	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_I-25
+FE35DC17	Austropuccinia psidii	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FE4F29E9	Lanmaoa sp. TRTC157169	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FEAC34C7	cf. Tylopilus sp. TRTC175157	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FEC3C109	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_Y-567	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_Y-567
+FEF2E0A9	Saccharomyces cerevisiae	Ascomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Saccharomyces_cerevisiae_NBRC_2375	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Saccharomyces_cerevisiae_NBRC_2375
+FEFE9B8E	Phakopsora pachyrhizi	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FF2B341B	Malassezia globosa	Basidiomycota	A_replaced_or_withdrawn	in do_annotation/suppress.txt; NCBI suppressed	Malassezia_globosa_3300051444_70	moved	/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/genome_annotation_retired_2026-12-09/Malassezia_globosa_3300051444_70
+FF2C3394	Puccinia arachidis	Basidiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FF51C85C	Globomyces sp. JEL0801	Chytridiomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FF892AFF	Rhizopus stolonifer	Mucoromycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
+FFCD9AFA	Saccharomyces cerevisiae	Ascomycota	E_no_assembly	in do_annotation/suppress.txt		no_folder	
