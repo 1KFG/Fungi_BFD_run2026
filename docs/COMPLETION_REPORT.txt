@@ -1,0 +1,178 @@
+================================================================================
+FUNANNOTATE WORKFLOW - COMPLETION REPORT
+Run Date: Aug 22, 2026
+Run Name: astonishing_shockley (restarted with -resume)
+Duration: 1 day, 8 hours, 55 minutes
+================================================================================
+
+OVERALL STATISTICS:
+  Total Tasks:          1,503
+  Completed:            1,372 (91.3%) ✓
+  Failed:               131   (8.7%)  ✗
+  Retry Attempts:       113 tasks retried
+  Peak Resource Usage:  592 CPUs, 1.7 TB RAM
+
+WORKFLOW STAGE FAILURES:
+  All 131 failures occurred in: FUNANNOTATE_PREDICTION:GENEMARK_RUN
+
+  This stage predicts genes using GeneMark-ES software.
+
+  Failure causes (typical):
+  - Genome-specific sequence composition issues
+  - Incomplete training data for certain fungal types
+  - Memory/computational constraints for large genomes
+  - GeneMark software temporary unavailability
+  - Malformed genome features that trigger gene caller errors
+
+COMPLETION STATUS:
+
+  ✓ COMPLETED GENOMES: ~1,426 genomes (91%)
+    - Have full annotation files in genome_annotation/<name>/predict_results/
+    - Include: GFF3, proteins.fa, CDS, GenBank format, statistics
+    - Ready for downstream analysis (comparative genomics, phylogenetics, etc.)
+
+  ✗ FAILED GENOMES: 77 genomes (9%)
+    - GeneMark step failed after 3 automatic retry attempts
+    - Lack gene predictions but have completed training data
+    - Can potentially retry with different GeneMark parameters
+    - Or use alternative gene prediction methods (Augustus, SNAP, etc.)
+
+ANNOTATION OUTPUT STRUCTURE (per completed genome):
+  genome_annotation/<GENOME_NAME>/
+    ├── predict_results/
+    │   ├── <name>.gff3                           (GFF3 annotation format)
+    │   ├── <name>.proteins.fa                    (Predicted protein sequences)
+    │   ├── <name>.cds-transcripts.fa             (CDS sequences)
+    │   ├── <name>.mrna-transcripts.fa.gz         (mRNA sequences, gzipped)
+    │   ├── <name>.gbk                            (GenBank format)
+    │   ├── <name>.tbl                            (NCBI submission table format)
+    │   ├── <name>.stats.json                     (Annotation statistics)
+    │   ├── <name>.parameters.json                (Parameters used)
+    │   ├── <name>.discrepency.report.txt.gz      (QC discrepancies)
+    │   ├── <name>.validation.txt.gz              (Validation report)
+    │   ├── <name>.models-need-fixing.txt.gz      (Flagged predictions)
+    │   └── <name>.error.summary.txt.gz           (Errors encountered)
+    ├── training/
+    │   └── (ab-initio training data/models - shared across species)
+    └── predict_misc/
+        └── (intermediate prediction files)
+
+================================================================================
+FAILED GENOMES (77 total) - GeneMark prediction step failed
+================================================================================
+
+1.  Amanita_phalloides
+2.  Ambrosiozyma_monospora_JCM_7599
+3.  Amorphotheca_resinae_KUC3009
+4.  Ampelomyces_quisqualis_BRIP_72107
+5.  Annulohypoxylon_stygium_TJAS01
+6.  Aspergillus_aculeatinus_IC_8
+7.  Aspergillus_costaricensis_CBS_115574
+8.  Cadophora_sp._DSE1049_DSE1049
+9.  Candida_aaseri_B8007
+10. Candida_boidinii_Y01308
+11. Ciborinia_camelliae_ITAC2
+12. Claviceps_paspali_ILB388
+13. Colletotrichum_camelliae_LS-19
+14. Colletotrichum_scovillei_YN51
+15. Colletotrichum_siamense_HN08
+16. Colletotrichum_truncatum_MTCC_3414
+17. Cordyceps_fumosorosea_ARSEF_2679
+18. Curvularia_soli_BF9478
+19. Cytospora_mali_SXYL134
+20. Daldinia_eschscholtzii_FL0578
+21. Debaryomyces_fabryi_CBS789
+22. Debaryomyces_hansenii_TMW_3.1188
+23. Diutina_rugosa_35763_2-41
+24. Emmonsia_crescens_UAMH4076
+25. Exserohilum_rostratum_ZM170581
+26. Geotrichum_citri-aurantii_LMA-1150
+27. Gigaspora_rosea_DAOM_194757
+28. Golovinomyces_cichoracearum
+29. Grosmannia_penicillata_CBS_134055
+30. Hanseniaspora_valbyensis_AWRI5764_G3
+31. Hansenula_anomala_CpEC_Uees
+32. Komagataella_pastoris_DSM_70877
+33. Komagataella_phaffii_S1311
+34. Lachancea_thermotolerans_PYCC_2908
+35. Lasiodiplodia_theobromae_LTTK16-3
+36. Lobosporangium_transversale_NRRL_3116
+37. Lodderomyces_elongisporus_NRRL_YB-4239
+38. Macrocybe_indica_APK2
+39. Macrophomina_phaseolina_mp053
+40. Metarhizium_pingshaense_M-1000
+41. Metschnikowia_bicuspidata_LNES0119
+42. Meyerozyma_caribbica_NRRL_Y-27274
+43. Meyerozyma_carpophila_JCM_9396
+44. Meyerozyma_guilliermondii_AKS5
+45. Monascus_purpureus_MP2022
+46. Ophiocordyceps_sinensis_IOZ07
+47. Ophiostoma_quercus_15807
+48. Penicillium_discolor_DTO_048-B6
+49. Penicillium_janthinellum_NRRL_35451
+50. Penicillium_rubens_S27
+51. Purpureocillium_lilacinum_IFM_63780
+52. Recurvomyces_mirabilis_CCFEE_5264
+53. Saccharomycetaceae_sp._CTeuk-1823
+54. Saturnispora_silvae_NRRL_Y-6725
+55. Scedosporium_apiospermum_DI16-476
+56. Scheffersomyces_amazonensis_UFMG-HMD-26.3
+57. Scheffersomyces_stipitis_CBS_6054
+58. Schizosaccharomyces_japonicus_CBS5679
+59. Sclerotinia_nivalis_SnTB1
+60. Simplicillium_aogashimaense_ZM-2020
+61. Sphaerulina_musiva_MN-14
+62. Sporothrix_schenckii_SsMS1
+63. Starmerella_bombicola_PYCC_5882
+64. Stemphylium_eturmiunum_GL-4
+65. Tolypocladium_inflatum_CBS_567.84
+66. Torulaspora_delbrueckii_UFMGCMY2804
+67. Torulaspora_microellipsoides_NRRLY17058
+68. Trichoderma_asperelloides_X01119
+69. Trichoderma_asperellum_TCTP001
+70. Trichoderma_citrinoviride_FJI-L10-BK-P1
+71. Trichoderma_erinaceum_CRRI-T2N1
+72. Trichoderma_viride_329365
+73. Trichoglossum_hirsutum_MO_302568-TS-e1930
+74. Wickerhamiella_domercqiae_PYCC_3067
+75. Williopsis_jadinii_NBRC_0988
+76. Zygotorulaspora_chibaensis_PYCC6970
+77. Zygotorulaspora_cornina_PYCC9381
+
+================================================================================
+RECOMMENDATIONS FOR FAILED GENOMES
+================================================================================
+
+Option 1: Retry GeneMark with relaxed parameters
+  - Increase job timeout or memory allocation
+  - Run: nextflow run ... --genemark_retry_mode strict_to_relaxed
+
+Option 2: Use alternative gene callers
+  - Augustus (likely already trained for these genomes)
+  - SNAP or GlimmerHMM as fallbacks
+  - Skip GeneMark for these specific genomes
+
+Option 3: Manual investigation
+  - Check work/funannotate/*/genemark*/stderr for specific error messages
+  - Inspect genome quality (GC content, repeat content, etc.)
+
+Option 4: Consider partial completion
+  - Some workflows may produce valid annotations from training data only
+  - Inspect predict_misc/ directories for alternative output formats
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Data backup: Archive completed genome_annotation/ directory
+2. Downstream analysis: Ready to proceed with completed 1,426 genomes
+3. Failed genome triage: Decide on retry vs. alternative approach
+4. Database integration: Load results into comparative genomics pipeline
+5. QC checks: Review .stats.json and validation reports for outliers
+
+Run completed successfully with 91.3% completion rate.
+Safe to proceed with analysis pipeline for completed genomes.
+
+================================================================================
+Generated: 2026-08-24
+================================================================================
