@@ -101,3 +101,7 @@ Rule: never edit an input file in place without a backup and a log row.
 - Rerun only the affected genome with a one-row samples sheet and a copy of the wave `params` file (example: `do_annotation_wave1/samples_rerun_cp1602.csv`, `params_rerun_cp1602.yaml`, `run_rerun_cp1602.sh`).
 
 Edits so far (see `EDIT_LOG.tsv`): contig `JBTHHO010000543.1` removed from `GCA_056882115.1_ASM5688211v1` (Nothopassalora_personata_Cp1602), 2026-10-21.
+
+## 7. Planned fixes for the 2027 rebuild
+
+See `docs/NEXT_REBUILD_2027.md`. It lists the known problems to fix before the next full rebuild (representatives and RNA-seq sharing, inputs and data, pipeline tooling). The RNA-seq and representative report is in `rnaseq_support_report_20261211/`.
